@@ -1,0 +1,26 @@
+{
+  "protocol": "cspc-chapter-3-hourly-gap-aware-v1",
+  "inputSha256": "8af0e24909e6c2759af253bad7e33f603b2e22352533170dbdbf032dd814145f",
+  "lookbackHours": 24,
+  "dataset": {
+    "candidateTrainingRecords": 252,
+    "validationRecords": 72,
+    "finalTrainingRecords": 324,
+    "testRecords": 61
+  },
+  "selectedHyperparameters": {
+    "lstm": {
+      "units": 32,
+      "learningRate": 0.01,
+      "epochs": 26
+    },
+    "lstmValidationMaeKwh": 0.0962,
+    "xgboost": {
+      "estimators": 100,
+      "maxDepth": 3,
+      "learningRate": 0.05
+    },
+    "xgboostValidationMaeKwh": 0.106
+  },
+  "testActualsArePartialCoverage": true
+}

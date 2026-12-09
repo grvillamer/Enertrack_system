@@ -1,0 +1,57 @@
+{
+  "protocol": "cspc-chapter-3-hourly-gap-aware-v1",
+  "inputSha256": "8af0e24909e6c2759af253bad7e33f603b2e22352533170dbdbf032dd814145f",
+  "lookbackHours": 24,
+  "trainingMetricsAreInSample": true,
+  "trainingMetrics": {
+    "lstm": {
+      "mean": {
+        "mae": 0.0997,
+        "rmse": 0.152,
+        "mape": 59.5758
+      },
+      "std": {
+        "mae": 0.003,
+        "rmse": 0.0007,
+        "mape": 4.7544
+      },
+      "nonzeroActualHours": 252
+    },
+    "xgboost": {
+      "mae": 0.055,
+      "rmse": 0.0786,
+      "mape": 35.2585
+    },
+    "persistence": {
+      "mae": 0.1174,
+      "rmse": 0.1977,
+      "mape": 55.1142
+    },
+    "sameHourPreviousDay": {
+      "mae": 0.121,
+      "rmse": 0.2023,
+      "mape": 72.913
+    }
+  },
+  "dataset": {
+    "candidateTrainingRecords": 252,
+    "validationRecords": 72,
+    "finalTrainingRecords": 324,
+    "testRecords": 61
+  },
+  "selectedHyperparameters": {
+    "lstm": {
+      "units": 32,
+      "learningRate": 0.01,
+      "epochs": 26
+    },
+    "lstmValidationMaeKwh": 0.0962,
+    "xgboost": {
+      "estimators": 100,
+      "maxDepth": 3,
+      "learningRate": 0.05
+    },
+    "xgboostValidationMaeKwh": 0.106
+  },
+  "testActualsArePartialCoverage": true
+}

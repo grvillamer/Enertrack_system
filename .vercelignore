@@ -1,0 +1,19 @@
+# Never upload secrets or local data to Vercel. The site only needs src/, the
+# Vite/TS config, gateway/consumption.mjs (shared code) and .figma/make/site.json.
+.env
+.env.local
+.env.*.local
+data/
+ml/
+.venv/
+figures/
+deployment/
+scripts/
+src/imports/
+dist/
+node_modules/
+.tmp/
+.figaro/
+*.docx
+*.sqlite
+*.sqlite-*
